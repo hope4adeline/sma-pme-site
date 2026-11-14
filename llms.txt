@@ -15,11 +15,11 @@ Three-pronged strategy: Find the Children (identify undiagnosed cases worldwide)
 
 ## Pages
 - [Home](https://sma-pme.org/): Mission overview and current statistics.
-- [The Disease](https://sma-pme.org/disease.html): Genetic origin, biological consequences, and clinical presentation of SMA-PME.
-- [Who We Are](https://sma-pme.org/about.html): About the organization and its founders.
-- [Our Children](https://sma-pme.org/children.html): Profiles of children living with SMA-PME/Farber disease (Adeline, Brayden, Karina, Khang, Kyndall, Megan, Noah, Sofia, Team Vehling (Emilie, Brodie & Maggie Mae), TJ, Weston, Zayd).
-- [Research](https://sma-pme.org/research.html): Research funded by the organization and the ACDase Deficiency Global Forum.
-- [Special Events](https://sma-pme.org/special-events.html): Fundraising events.
-- [Gratitude](https://sma-pme.org/gratitude.html): Acknowledgment of donors and supporters.
-- [Donate](https://sma-pme.org/donate.html): Ways to support the organization financially.
-- [Contact](https://sma-pme.org/contact.html): Contact information for families, physicians, volunteers, and partners.
+- [The Disease](https://sma-pme.org/disease): Genetic origin, biological consequences, and clinical presentation of SMA-PME.
+- [Who We Are](https://sma-pme.org/about): About the organization and its founders.
+- [Our Children](https://sma-pme.org/children): Profiles of children living with SMA-PME/Farber disease (Adeline, Brayden, Karina, Khang, Kyndall, Megan, Noah, Sofia, Team Vehling (Emilie, Brodie & Maggie Mae), TJ, Weston, Zayd).
+- [Research](https://sma-pme.org/research): Research funded by the organization and the ACDase Deficiency Global Forum.
+- [Special Events](https://sma-pme.org/special-events): Fundraising events.
+- [Gratitude](https://sma-pme.org/gratitude): Acknowledgment of donors and supporters.
+- [Donate](https://sma-pme.org/donate): Ways to support the organization financially.
+- [Contact](https://sma-pme.org/contact): Contact information for families, physicians, volunteers, and partners.
