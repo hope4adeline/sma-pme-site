@@ -282,6 +282,45 @@
       text-decoration: none;
     }
     .hero-events-link:hover { text-decoration: underline; }
+    .hero-match {
+      max-width: 520px;
+      background: linear-gradient(135deg, rgba(0,112,186,0.14), rgba(0,112,186,0.06));
+      border: 2px solid rgba(0,112,186,0.45);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+    .hero-match-label {
+      color: #0070ba;
+      font-size: 13px; font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+    .hero-match-title {
+      font-family: var(--serif);
+      color: #003087 !important;
+      font-size: 24px !important; font-weight: 700; line-height: 1.25 !important;
+      margin: 0 0 8px !important;
+    }
+    .hero-match p {
+      color: #1a1208;
+      font-size: 15px; line-height: 1.6;
+      margin: 0 0 6px;
+    }
+    .hero-match p.hero-match-terms {
+      font-size: 12px;
+      color: rgba(26,18,8,0.65);
+      font-style: italic;
+    }
+    .hero-match-link {
+      display: inline-block;
+      margin-top: 6px;
+      color: #0070ba;
+      font-size: 15px; font-weight: 700;
+      text-decoration: none;
+    }
+    .hero-match-link:hover { text-decoration: underline; }
     .hero-actions {
       display: flex; gap: 16px; flex-wrap: wrap;
     }
