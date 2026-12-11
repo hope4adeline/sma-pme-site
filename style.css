@@ -2134,6 +2134,13 @@
       line-height: 1.6;
       margin-bottom: 14px;
     }
+    .event-vehling-qr p.event-vehling-or {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-style: italic;
+      font-weight: 600;
+      margin: 22px 0 12px;
+    }
     .event-vehling-qr p a {
       color: var(--amber);
       font-weight: 600;
